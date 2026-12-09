@@ -1,20 +1,20 @@
 {
-  "name": "kmodes",
-  "package": "kmodes",
-  "version": "1.0.0",
-  "title": "مكتبة kmodes — مكتبة kmodes للغة APL للغة APL",
-  "description": "مكتبة kmodes للغة APL. كلمات عربية للغة APL تلف حزمة kmodes.",
-  "entry": "kmodes_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kmodes"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kmodes"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kmodes"
+ "name": "kmodes",
+ "package": "kmodes",
+ "version": "1.0.0",
+ "title": "مكتبة kmodes للغة APL",
+ "description": "مكتبة kmodes للغة APL. كلمات عربية للغة APL تلف حزمة kmodes.",
+ "entry": "kmodes_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kmodes"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kmodes"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kmodes"
 }
